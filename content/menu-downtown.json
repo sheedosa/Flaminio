@@ -154,7 +154,8 @@
         "ar": "باستا فواكه البحر",
         "price": 57,
         "den": "Spaghetti with tomato sauce, seafood mix, garlic, and basil.",
-        "dar": "سباغيتي مع صلصة الطماطم، فواكه البحر، ثوم، وريحان."
+        "dar": "سباغيتي مع صلصة الطماطم، فواكه البحر، ثوم، وريحان.",
+        "img": "content/photos/downtown/seafood-pasta-my01nr0x.jpg"
       },
       {
         "id": "alfredo-pasta",
@@ -279,7 +280,7 @@
     "id": "meat",
     "en": "Meat Selections",
     "ar": "اللحوم",
-    "img": "content/photos/downtown/cat-meat-mwqe0il5.jpg",
+    "img": "content/photos/downtown/cat-meat-my01n6ic.jpg",
     "items": [
       {
         "id": "grilled-fillet-steak",
@@ -328,7 +329,8 @@
         "ar": "فيليه بصوص الترفاس",
         "price": 135,
         "den": "",
-        "dar": ""
+        "dar": "",
+        "img": "content/photos/downtown/fillet-steak-with-truffle-sauce-my01mfnv.jpg"
       }
     ]
   },
