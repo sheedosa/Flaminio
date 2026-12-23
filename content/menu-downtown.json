@@ -3,7 +3,7 @@
     "id": "soups",
     "en": "Soups",
     "ar": "الشوربات",
-    "img": "content/photos/downtown/cat-soups-mwdurvjy.jpg",
+    "img": "content/photos/downtown/cat-soups-my011l9y.jpg",
     "items": [
       {
         "id": "red-seafood-soup",
@@ -28,7 +28,8 @@
         "ar": "شربة مشروم",
         "price": 35,
         "den": "Creamy mushroom soup with fresh mushroom pieces, delivering a rich and flavorful experience.",
-        "dar": "شوربة كريمية مع قطع المشروم الطازج، نكهة غنية ودافقة باللذة."
+        "dar": "شوربة كريمية مع قطع المشروم الطازج، نكهة غنية ودافقة باللذة.",
+        "img": "content/photos/downtown/mushroom-soup-my010eyk.jpg"
       },
       {
         "id": "vegetable-soup",
@@ -145,7 +146,7 @@
     "id": "pasta",
     "en": "Pasta",
     "ar": "الباستا",
-    "img": "content/photos/downtown/cat-pasta-mwdv1xif.jpg",
+    "img": "content/photos/downtown/cat-pasta-my017mer.jpg",
     "items": [
       {
         "id": "seafood-pasta",
@@ -169,7 +170,8 @@
         "ar": "بيستو",
         "price": 55,
         "den": "Rigatoni pasta with pesto sauce, cooking cream, and chicken pieces.",
-        "dar": "ريغاتوني مع صوص البيستو، كريمة الطبخ، وقطع الدجاج."
+        "dar": "ريغاتوني مع صوص البيستو، كريمة الطبخ، وقطع الدجاج.",
+        "img": "content/photos/downtown/pesto-pasta-my015rjg.jpg"
       },
       {
         "id": "arrabbiata-pasta",
