@@ -512,14 +512,6 @@
         "dar": ""
       },
       {
-        "id": "burrata-pizza",
-        "en": "Burrata Pizza",
-        "ar": "بيتزا بوراتا",
-        "price": null,
-        "den": "",
-        "dar": ""
-      },
-      {
         "id": "d-my36xs5t",
         "en": "",
         "ar": "بيتزا الحبة الكاملة ",
@@ -527,6 +519,14 @@
         "den": "",
         "dar": "",
         "isNew": true
+      },
+      {
+        "id": "burrata-pizza",
+        "en": "Burrata Pizza",
+        "ar": "بيتزا بوراتا",
+        "price": null,
+        "den": "",
+        "dar": ""
       }
     ]
   },
@@ -1062,7 +1062,8 @@
         "price": 35,
         "den": "",
         "dar": "",
-        "isNew": true
+        "isNew": true,
+        "hidden": true
       }
     ]
   }
