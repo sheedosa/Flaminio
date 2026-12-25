@@ -1003,5 +1003,58 @@
         ]
       }
     ]
+  },
+  {
+    "id": "c-my3306sq",
+    "en": "sandwiches",
+    "ar": "الساندويتشات",
+    "img": null,
+    "items": [
+      {
+        "id": "d-my33i30q",
+        "en": "Chicken Banozo",
+        "ar": "بانوزو دجاج",
+        "price": 25,
+        "den": "",
+        "dar": "",
+        "isNew": true
+      },
+      {
+        "id": "d-my33kw2v",
+        "en": "Minced meat banuzo",
+        "ar": "بانوزو لحم مفروم ",
+        "price": 30,
+        "den": "",
+        "dar": "",
+        "isNew": true
+      },
+      {
+        "id": "d-my33m893",
+        "en": "Chicken Corny ",
+        "ar": "كورني دجاج",
+        "price": 25,
+        "den": "",
+        "dar": "",
+        "isNew": true
+      },
+      {
+        "id": "d-my348f45",
+        "en": "Corny minced meat",
+        "ar": "كورني لحم مفروم ",
+        "price": 30,
+        "den": "",
+        "dar": "",
+        "isNew": true
+      },
+      {
+        "id": "d-my348im4",
+        "en": "Steak sandwich",
+        "ar": "ساندوتش ستيك",
+        "price": 35,
+        "den": "",
+        "dar": "",
+        "isNew": true
+      }
+    ]
   }
 ]
