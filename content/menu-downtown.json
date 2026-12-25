@@ -518,6 +518,15 @@
         "price": null,
         "den": "",
         "dar": ""
+      },
+      {
+        "id": "d-my36xs5t",
+        "en": "",
+        "ar": "بيتزا الحبة الكاملة ",
+        "price": 45,
+        "den": "",
+        "dar": "",
+        "isNew": true
       }
     ]
   },
