@@ -644,6 +644,14 @@
         "price": 34,
         "den": "Pizza with tomato sauce, mozzarella cheese, and mushrooms.",
         "dar": "بيتزا مع صلصة الطماطم، جبنة موتزاريلا، وماشروم."
+      },
+      {
+        "id": "d-my76g48r",
+        "en": "",
+        "ar": "بيتزا الحبة الكاملة",
+        "price": 45,
+        "den": "",
+        "dar": ""
       }
     ]
   },
