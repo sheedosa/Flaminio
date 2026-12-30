@@ -468,7 +468,8 @@
         "ar": "بيتزا شيكاغو",
         "price": 65,
         "den": "Double-crust pizza stuffed with chicken, minced beef, mushrooms, and a blend of cheeses.",
-        "dar": "من طبقتين من العجينة محشوة بالدجاج، اللحم المفروم، الفطر، ومزيج من الأجبان."
+        "dar": "من طبقتين من العجينة محشوة بالدجاج، اللحم المفروم، الفطر، ومزيج من الأجبان.",
+        "img": "content/photos/downtown/chicago-pizza-mya0mt1y.jpg"
       },
       {
         "id": "minced-beef-pizza",
@@ -504,14 +505,6 @@
         "img": "content/photos/downtown/four-cheese-pizza-mwtlxefq.jpg"
       },
       {
-        "id": "truffle-pizza",
-        "en": "Truffle Pizza",
-        "ar": "بيتزا ترافل",
-        "price": 70,
-        "den": "",
-        "dar": ""
-      },
-      {
         "id": "d-my36xs5t",
         "en": "",
         "ar": "بيتزا الحبة الكاملة ",
@@ -520,6 +513,15 @@
         "dar": "",
         "isNew": true,
         "img": "content/photos/downtown/d-my36xs5t-mya0gu3h.jpg"
+      },
+      {
+        "id": "truffle-pizza",
+        "en": "Truffle Pizza",
+        "ar": "بيتزا ترافل",
+        "price": 70,
+        "den": "",
+        "dar": "",
+        "img": "content/photos/downtown/truffle-pizza-mya0odt0.jpg"
       },
       {
         "id": "burrata-pizza",
