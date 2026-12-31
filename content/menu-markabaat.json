@@ -507,7 +507,7 @@
     "id": "seafood",
     "en": "Seafood Dishes",
     "ar": "أطباق فواكه البحر",
-    "img": "seafood-pan",
+    "img": "content/photos/markabaat/cat-seafood-mybdb15u.jpg",
     "items": [
       {
         "id": "salmon-with-cheese",
@@ -515,7 +515,8 @@
         "ar": "سالمون بالجبنة",
         "price": 120,
         "den": "Salmon fillet with mashed potatoes, mushrooms, cooking cream, and blue cheese.",
-        "dar": "قطعة سالمون فيليه مع بطاطا مهروسة، مشروم، كريمة طبخ، وجبنة زرقاء."
+        "dar": "قطعة سالمون فيليه مع بطاطا مهروسة، مشروم، كريمة طبخ، وجبنة زرقاء.",
+        "img": "content/photos/markabaat/salmon-with-cheese-mybdccvb.jpg"
       },
       {
         "id": "royal-shrimp-with-garlic-lemon",
@@ -547,7 +548,8 @@
         "ar": "سمك مشوي",
         "price": 75,
         "den": "Grilled fish served with fries, mixed vegetables, and rice.",
-        "dar": "سمك مشوي مع بطاطا مقلية، خضار مشكلة، وأرز."
+        "dar": "سمك مشوي مع بطاطا مقلية، خضار مشكلة، وأرز.",
+        "img": "content/photos/markabaat/grilled-fish-mybd9i7w.jpg"
       }
     ]
   },
@@ -668,7 +670,7 @@
         "price": 16,
         "den": "Grilled beef burger with lettuce, tomatoes, cheese, and special sauce.",
         "dar": "برغر لحم بقري مشوي مع خس، طماطم، جبنة، وصوص خاص.",
-        "img": "content/photos/markabaat/beef-burger-mwuo20l7.jpg"
+        "img": "content/photos/markabaat/beef-burger-mybdd2eg.jpg"
       },
       {
         "id": "skillet-burger",
@@ -684,7 +686,8 @@
         "ar": "بانيه",
         "price": 14,
         "den": "Breaded chicken burger with lettuce, tomatoes, cheese, and special sauce.",
-        "dar": "دجاج بانيه مقرمش مع خس، طماطم، جبنة، وصوص خاص."
+        "dar": "دجاج بانيه مقرمش مع خس، طماطم، جبنة، وصوص خاص.",
+        "img": "content/photos/markabaat/banieh-mybde184.jpg"
       },
       {
         "id": "chicken-fajitas",
