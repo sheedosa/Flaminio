@@ -51,7 +51,7 @@
     "id": "salads",
     "en": "Salads",
     "ar": "السلاطات",
-    "img": "greek-salad",
+    "img": "content/photos/markabaat/cat-salads-mybdxqgd.jpg",
     "items": [
       {
         "id": "caesar-salad",
@@ -107,7 +107,8 @@
         "ar": "سلطة الأفوكادو",
         "price": 48,
         "den": "Guacamole, tomatoes, and shrimp.",
-        "dar": "جواكامولي، أناناس، وجمبري ملكي."
+        "dar": "جواكامولي، أناناس، وجمبري ملكي.",
+        "img": "content/photos/markabaat/avocado-salad-mybdz7kd.jpg"
       },
       {
         "id": "tropical-salad",
@@ -516,7 +517,7 @@
         "price": 120,
         "den": "Salmon fillet with mashed potatoes, mushrooms, cooking cream, and blue cheese.",
         "dar": "قطعة سالمون فيليه مع بطاطا مهروسة، مشروم، كريمة طبخ، وجبنة زرقاء.",
-        "img": "content/photos/markabaat/salmon-with-cheese-mybdccvb.jpg"
+        "img": "content/photos/markabaat/salmon-with-cheese-mybdv7lb.jpg"
       },
       {
         "id": "royal-shrimp-with-garlic-lemon",
