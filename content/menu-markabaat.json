@@ -372,7 +372,7 @@
     "id": "steaks",
     "en": "Fillet & Steaks",
     "ar": "الفيليه والستيك",
-    "img": "tomahawk",
+    "img": "content/photos/markabaat/cat-steaks-mydesaqf.jpg",
     "items": [
       {
         "id": "grilled-fillet",
@@ -436,7 +436,8 @@
         "ar": "طبق التوماهوك",
         "price": 130,
         "den": "Tomahawk steak served with pasta in Italian tomato sauce, mixed vegetables, and mashed potatoes.",
-        "dar": "ستيك التوماهوك يقدم مع باستا بصلصة الطماطم الإيطالية، خضار مشكلة، وبطاطا مهروسة."
+        "dar": "ستيك التوماهوك يقدم مع باستا بصلصة الطماطم الإيطالية، خضار مشكلة، وبطاطا مهروسة.",
+        "img": "content/photos/markabaat/tomahawk-steak-mydepfgc.jpg"
       },
       {
         "id": "flaminio-mixed-grill",
@@ -517,7 +518,7 @@
         "price": 120,
         "den": "Salmon fillet with mashed potatoes, mushrooms, cooking cream, and blue cheese.",
         "dar": "قطعة سالمون فيليه مع بطاطا مهروسة، مشروم، كريمة طبخ، وجبنة زرقاء.",
-        "img": "content/photos/markabaat/salmon-with-cheese-mybdv7lb.jpg"
+        "img": "content/photos/markabaat/salmon-with-cheese-mydf0kpv.jpg"
       },
       {
         "id": "royal-shrimp-with-garlic-lemon",
@@ -590,7 +591,8 @@
         "ar": "بيتزا فواكه البحر",
         "price": 50,
         "den": "Pizza topped with assorted seafood, tomato sauce, and mozzarella cheese.",
-        "dar": "بيتزا غنية بفواكه البحر المتنوعة مع صلصة الطماطم وجبنة موتزاريلا."
+        "dar": "بيتزا غنية بفواكه البحر المتنوعة مع صلصة الطماطم وجبنة موتزاريلا.",
+        "img": "content/photos/markabaat/seafood-pizza-mydf3p7h.jpg"
       },
       {
         "id": "vegetarian-pizza",
@@ -679,7 +681,8 @@
         "ar": "برغر سكيليت",
         "price": 45,
         "den": "Two pieces of meat with mushroom sauce.",
-        "dar": "قطعتين من اللحم وصوص الفطر."
+        "dar": "قطعتين من اللحم وصوص الفطر.",
+        "img": "content/photos/markabaat/skillet-burger-mydez3p0.jpg"
       },
       {
         "id": "banieh",
@@ -744,7 +747,8 @@
         "ar": "كورني دجاج",
         "price": 25,
         "den": "Corny bread filled with grilled chicken, tomato sauce, and cheese.",
-        "dar": "خبز كورني محشو بدجاج مشوي مع صلصة الطماطم والجبنة."
+        "dar": "خبز كورني محشو بدجاج مشوي مع صلصة الطماطم والجبنة.",
+        "img": "content/photos/markabaat/chicken-corny-mydew1i8.jpg"
       },
       {
         "id": "beef-corny",
